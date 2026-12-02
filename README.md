@@ -8,7 +8,7 @@ Claude Code 스킬: 그럴듯해 보이지만 코드만 늘리고 유지보수�
 ## 설치
 
 ```bash
-git clone https://github.com/bluelucifer/avoiding-slop-code.git ~/.claude/skills/avoiding-slop-code
+git clone https://github.com/TheMagicTower/avoiding-slop-code.git ~/.claude/skills/avoiding-slop-code
 ```
 
 ## 출처
